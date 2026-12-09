@@ -1,24 +1,30 @@
 ### Hi, I'm Abdullah Ostaz 👋
 
-Senior UX/UI Designer based in Cairo, with 7+ years of experience crafting seamless, visually appealing digital products that balance aesthetics and usability.
+Senior UX/UI Designer and builder based in Cairo. I design and build digital products end to end, from research and interface design to working code across mobile and web.
 
 **Currently**
 
 🏢 Senior UX/UI Design Consultant at MedGulf Insurance, Saudi Arabia (since July 2023)
 
-**What I work on**
+**Design**
 
-🛡️ Insurance user journeys and enterprise digital products
+🎨 UX/UI design, product strategy, usability testing, design systems, and prototyping in Figma
 
-🍽️ Restaurant and ordering platforms, from menus to landing pages
+🌍 Bilingual Arabic-English interfaces, RTL-first
 
-🏗️ B2B marketplaces and inventory platforms for food and retail
+**Code**
 
-📱 Mobile apps and event-planning user flows
+💻 Mobile and web apps with Flutter, Dart, Kotlin, Swift, and Java
 
-🌐 Bilingual Arabic-English (RTL-first) interfaces
+⚙️ JavaScript, TypeScript, HTML, and CSS
 
-🤖 AI-powered tools and automation using the OpenAI API
+🤖 AI-powered tools and automation with the OpenAI API and n8n
+
+🚀 Always happy to pick up a new stack when a project needs one
+
+**Work I've shipped**
+
+🍽️ Restaurant and ordering platforms, 🛡️ insurance user journeys, 🏗️ B2B marketplaces, 📱 event-planning apps, 🎮 bilingual games, 💌 digital invitations
 
 **Experience**
 
@@ -30,6 +36,6 @@ Wateen · Trustangle · Jigsaw · TooPOPTech
 
 🎨 Create High-Fidelity Designs and Prototypes in Figma, Google / Coursera
 
-**Tools:** Figma · Sketch · Adobe XD · Balsamiq · InVision · Usability testing · AI design tools · Flutter · Kotlin · Swift
+**Languages:** Arabic · English
 
 📫 Open to part-time and consulting work.
